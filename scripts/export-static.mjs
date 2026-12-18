@@ -44,33 +44,39 @@ const projectOrigin = siteVariant === 'online'
   ? 'https://www.breaksymmetry.online/abbystar3d/'
   : 'https://breaksymmetry.net/abbystar3d/';
 
-for (const name of ['index.html', 'en.html']) {
+for (const name of ['index.html', 'en.html', 'journal.html']) {
   const page = path.join(outputDir, 'abbystar3d', name);
   const html = await readFile(page, 'utf8');
   const marker = '<!-- site-legal -->';
   if (!html.includes(marker)) throw new Error(`Missing legal footer marker in ${name}`);
   const isEnglish = name === 'en.html';
-  const url = isEnglish ? projectOrigin + name : projectOrigin;
+  const isJournal = name === 'journal.html';
+  const url = name === 'index.html' ? projectOrigin : projectOrigin + name;
+  const legal = isJournal ? projectLegal.replace('class="wrap row"', 'class="w links"') : projectLegal;
   const title = html.match(/<title>([^<]+)<\/title>/)?.[1].replaceAll('"', '&quot;');
   if (!title || !html.includes('</head>')) throw new Error(`Missing title or head in ${name}`);
-  const description = isEnglish
+  const pageDescription = html.match(/<meta name="description" content="([^"]+)"/)?.[1];
+  if (isJournal && !pageDescription) throw new Error('Missing development journal description');
+  const description = pageDescription ?? (isEnglish
     ? 'Explore the world of Abby Star through a 3D game in development and a music video in progress, from the steelworks to the house under the flame tree.'
-    : '从钢铁城到凤凰树下的家，看看打破对称如何把同一座山城做成《艾比之星》3D 重制版和音乐短片。游戏与影像均在制作中。';
-  const imageAlt = isEnglish ? 'A house beneath the flame tree in Abby Star' : '《艾比之星》凤凰树下的家';
-  const sharing = `
-    <link rel="canonical" href="${url}">
+    : '从钢铁城到凤凰树下的家，看看打破对称如何把同一座山城做成《艾比之星》3D 重制版和音乐短片。游戏与影像均在制作中。');
+  const image = isJournal ? 'house.webp' : 'home.webp';
+  const imageAlt = isJournal ? '《艾比之星》临水住宅的圆窗' : isEnglish ? 'A house beneath the flame tree in Abby Star' : '《艾比之星》凤凰树下的家';
+  const alternateLanguages = isJournal ? '' : `
     <link rel="alternate" hreflang="zh-CN" href="${projectOrigin}">
-    <link rel="alternate" hreflang="en" href="${projectOrigin}en.html">
-    <meta name="description" content="${description}">
-    <meta property="og:type" content="website">
+    <link rel="alternate" hreflang="en" href="${projectOrigin}en.html">`;
+  const sharing = `
+    <link rel="canonical" href="${url}">${alternateLanguages}
+    ${pageDescription ? '' : `<meta name="description" content="${description}">`}
+    <meta property="og:type" content="${isJournal ? 'article' : 'website'}">
     <meta property="og:url" content="${url}">
     <meta property="og:title" content="${title}">
     <meta property="og:description" content="${description}">
-    <meta property="og:image" content="${projectOrigin}home.webp">
+    <meta property="og:image" content="${projectOrigin}${image}">
     <meta property="og:image:alt" content="${imageAlt}">
     <meta name="twitter:card" content="summary_large_image">
   `;
-  await writeFile(page, html.replace(marker, projectLegal).replace('</head>', sharing + '</head>'));
+  await writeFile(page, html.replace(marker, legal).replace('</head>', sharing + '</head>'));
 }
 
 const npmCommand = process.platform === 'win32' ? 'npm.cmd' : 'npm';
