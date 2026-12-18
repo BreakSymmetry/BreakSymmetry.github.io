@@ -22,6 +22,8 @@ const routes = ['/', '/games', '/medicine-ai', '/gameinfo', '/journal', ...journ
 await rm(outputDir, { recursive: true, force: true });
 await mkdir(outputDir, { recursive: true });
 await cp(path.join(projectDir, 'dist/client'), outputDir, { recursive: true });
+// Vinext renders the App Router icon link, but omits that file from dist/client.
+await cp(path.join(projectDir, 'app/icon.jpeg'), path.join(outputDir, 'icon.jpeg'));
 if (siteVariant === 'net') {
   // Domestic game agreements and filing-linked documents must never be
   // published as part of the international site.
