@@ -12,21 +12,21 @@ const copy = {
     nav: ['游戏', 'Medicine AI', '文章', '联系'],
     heroLabel: '打破既定边界',
     heroTitle: <>为未知，<br /><em>创造新的可能。</em></>,
-    heroIntro: '从像素世界到蛋白质系统，我们在成都把技术、设计与长期主义放在一起，探索游戏与 Medicine AI 的下一种形态。',
+    heroIntro: '打破对称是一家来自成都的科技公司。我们用 AI 辅助原创游戏和数字影像制作，也在 Medicine AI 领域研究蛋白质系统。',
     heroPrimary: '进入游戏工作室',
     heroSecondary: '进入 Medicine AI',
-    fields: ['创造可以进入的世界', '理解生命的复杂语言'],
+    fields: ['艾比之星 · 3D 重制版', '理解生命的复杂语言'],
     sectionLabel: '我们的工作 / WHAT WE DO',
     sectionTitle: <>两个尺度，<br />同一种<em>探索精神。</em></>,
-    sectionIntro: '游戏让想象成为可以体验的世界；Bio AI 让数据成为理解生命的新工具。看似遥远的两端，背后都是对复杂系统、智能与创造力的长期投入。',
-    gameKicker: 'GAME STUDIO / 游戏开发',
-    gameTitle: '让好游戏被长久地玩下去。',
-    gameBody: '我们开发并长期维护有鲜明表达的独立游戏，也持续研究信息论、几何系统与 AI NPC 怎样产生新的可玩性。',
-    gameProduct: '代表作品',
+    sectionIntro: '在游戏里，我们用几何描述一条路、一阵风和子弹的轨迹。在 Medicine AI 研究中，我们关注蛋白质的结构与状态。两项工作都从同一个问题出发，怎样把观察到的规律写成可以验证的模型？',
+    gameKicker: 'GAME STUDIO / 原创游戏与影像',
+    gameTitle: '同一座山城，两种讲法。',
+    gameBody: '在《艾比之星》3D 重制版里，艾比要穿过钢厂。在制作中的音乐短片里，镜头从家门口的球场出发，沿江走向发射场。我们用 AI 辅助角色、场景和动作制作，让同一组素材在游戏和影像里各自讲故事。',
+    gameProduct: '2018 年发行 · 像素原作',
     gameName: '艾比之星',
     gameDesc: '末世像素风动作 Roguelike。一位少女，一颗异星，和一场仍在继续的冒险。',
-    gameMetrics: [['11万+', '社区关注'], ['8.4', '玩家评分'], ['3', '全球平台']],
-    gameCta: '进入游戏世界',
+    gameMetrics: [['约 14 万', '下载'], ['约 10 万', '关注'], ['8.4', '评分']],
+    gameCta: '查看 3D 重制版开发记录',
     gameDirectionCta: '查看游戏工作室',
     bioKicker: 'MEDICINE AI / 蛋白质智能',
     bioTitle: '把结构、状态与实验连接起来。',
@@ -39,8 +39,8 @@ const copy = {
     journalIntro: '游戏文章与 Medicine AI 研究笔记分开呈现。每条路线都有自己的问题、证据与迭代节奏。',
     journalCta: '阅读文章',
     journalArchiveCta: '查看全部文章',
-    gameNotesTitle: '游戏制作与 Game AI',
-    gameNotesIntro: '原创游戏、玩法系统、AI NPC，以及从旧博客整理的开发档案。',
+    gameNotesTitle: '游戏制作与 AI',
+    gameNotesIntro: '从几何与信息论到武器和关卡，记录我们如何把理论做成可玩的体验。',
     medicineNotesTitle: 'Medicine AI 研究笔记',
     medicineNotesIntro: '蛋白质结构、状态、实验监督与可追溯研究工作流。',
     directionCta: '进入方向',
@@ -53,34 +53,34 @@ const copy = {
     ],
     aboutLabel: 'BREAK SYMMETRY',
     aboutTitle: <>我们不想预测未来。<br /><em>我们想参与创造它。</em></>,
-    aboutBody: '成都打破对称科技有限公司是一家立足成都、面向全球的探索型科技公司。我们在游戏开发与 Medicine AI 两条业务线上工作，把信息论、几何、人工智能与实验科学连接起来，创造有生命力的产品与研究工具。',
+    aboutBody: '成都打破对称科技有限公司专注原创游戏、数字影像和 Medicine AI 研究。从游戏里的共形流场到蛋白质系统的建模，我们用数学和人工智能探索复杂现象，把想法交给作品和实验去检验。',
     contactLabel: '一起打破下一个边界',
     contactTitle: '有游戏、技术或 Medicine AI 方向的合作想法？',
     contactBody: '欢迎与我们交流研发、产品与长期合作机会。',
     contactCta: '写信给我们',
     githubCta: '访问 GitHub',
     communityCta: '访问《艾比之星》社区',
-    footerNote: '游戏开发 × Medicine AI · 成都，中国',
+    footerNote: '原创游戏与影像 × Medicine AI · 成都，中国',
   },
   en: {
     nav: ['Games', 'Medicine AI', 'Notes', 'Contact'],
     heroLabel: 'BREAK THE EXPECTED',
     heroTitle: <>Creating new possibilities<br /><em>for the unknown.</em></>,
-    heroIntro: 'From pixel worlds to protein systems, our Chengdu team brings technology, design and long-term thinking together to explore what comes next in games and Medicine AI.',
+    heroIntro: 'Based in Chengdu, Break Symmetry uses AI to create original games and films. Our Medicine AI research explores protein systems.',
     heroPrimary: 'Enter Game Studio',
     heroSecondary: 'Enter Medicine AI',
-    fields: ['Building worlds you can enter', 'Reading the complex language of life'],
+    fields: ['Abby Star · 3D Remake', 'Reading the complex language of life'],
     sectionLabel: 'WHAT WE DO / 我们的工作',
     sectionTitle: <>Two scales.<br />One spirit of <em>exploration.</em></>,
-    sectionIntro: 'Games turn imagination into worlds we can experience. Bio AI turns data into a new instrument for understanding life. Both demand a lasting commitment to complex systems, intelligence and creativity.',
-    gameKicker: 'GAME STUDIO / 游戏开发',
-    gameTitle: 'Making good games worth returning to.',
-    gameBody: 'We create and sustain independent games, while researching how information theory, geometry and AI NPCs can open new forms of play.',
-    gameProduct: 'Featured title',
+    sectionIntro: 'In our games, geometry describes the curve of a road and the path of a projectile. In Medicine AI, we study protein structures and states. Both start with a question. How can we turn what we observe into a model we can test?',
+    gameKicker: 'GAME STUDIO / GAMES & FILM',
+    gameTitle: 'One town, two ways to tell its story.',
+    gameBody: 'In the 3D remake of Abby Star, Abby fights her way across a steelworks. In our music video in progress, the camera follows the river from a neighborhood basketball court to the launch site. AI helps us build the characters, scenery and movement that both stories share.',
+    gameProduct: '2018 · ORIGINAL PIXEL GAME',
     gameName: 'Abby Star',
     gameDesc: 'A post-apocalyptic pixel action roguelike. One girl, one alien world, and an adventure that is still evolving.',
-    gameMetrics: [['110K+', 'Community'], ['8.4', 'Player rating'], ['3', 'Global platforms']],
-    gameCta: 'Enter the game world',
+    gameMetrics: [['~140K', 'Downloads'], ['~100K', 'Followers'], ['8.4', 'Rating']],
+    gameCta: 'Explore the 3D remake in development',
     gameDirectionCta: 'Visit Game Studio',
     bioKicker: 'MEDICINE AI / PROTEIN INTELLIGENCE',
     bioTitle: 'Connecting structures, states and experiments.',
@@ -93,8 +93,8 @@ const copy = {
     journalIntro: 'Game writing and Medicine AI research notes now have separate homes, reflecting their different questions, evidence and pace of iteration.',
     journalCta: 'Read article',
     journalArchiveCta: 'View all articles',
-    gameNotesTitle: 'Game making & Game AI',
-    gameNotesIntro: 'Original games, play systems, AI NPCs and development archives reconstructed from our early blog.',
+    gameNotesTitle: 'Games & AI',
+    gameNotesIntro: 'How geometry and information theory inform the design of weapons, levels and game systems.',
     medicineNotesTitle: 'Medicine AI research notes',
     medicineNotesIntro: 'Protein structures, states, experimental supervision and traceable research workflows.',
     directionCta: 'Enter direction',
@@ -107,14 +107,14 @@ const copy = {
     ],
     aboutLabel: 'BREAK SYMMETRY',
     aboutTitle: <>We do not want to predict the future.<br /><em>We want to help create it.</em></>,
-    aboutBody: 'Chengdu Break Symmetry Technology is an exploration-driven company based in Chengdu and working globally. Across game development and Medicine AI, we connect information theory, geometry, artificial intelligence and experimental science.',
+    aboutBody: 'Chengdu Break Symmetry Technology creates original games and films and conducts Medicine AI research. We use mathematics and AI to study complex systems, from the flow fields in our games to models of protein structure.',
     contactLabel: 'LET’S BREAK THE NEXT BOUNDARY',
     contactTitle: 'Exploring a collaboration in games, technology or Medicine AI?',
     contactBody: 'We welcome conversations around R&D, products and long-term partnerships.',
     contactCta: 'Email us',
     githubCta: 'Visit GitHub',
     communityCta: 'Visit the Abby Star community',
-    footerNote: 'Game Development × Medicine AI · Chengdu, China',
+    footerNote: 'Games & Film × Medicine AI · Chengdu, China',
   },
 };
 
@@ -135,13 +135,14 @@ export default function HomeClient({
 }: HomeClientProps) {
   const [locale, setLocale] = useState<Locale>(initialLocale);
   const t = copy[locale];
+  const remakeHref = locale === 'zh' ? '/abbystar3d/' : '/abbystar3d/en.html';
   const gamePosts = journalPostsByDate.filter((post) => post.category !== 'MEDICINE AI');
   const medicinePosts = journalPostsByDate.filter((post) => post.category === 'MEDICINE AI');
 
   const toggleLocale = () => setLocale((current) => current === 'zh' ? 'en' : 'zh');
 
   return (
-    <main>
+    <main lang={locale === 'zh' ? 'zh-CN' : 'en'}>
       <header className="site-header">
         <a className="brand" href="#top" aria-label={locale === 'zh' ? '打破对称科技首页' : 'Break Symmetry home'}>
           <Image src="/brand-mark.jpeg" alt="" width={48} height={48} className="brand-mark" priority />
@@ -166,10 +167,10 @@ export default function HomeClient({
           </div>
         </div>
         <div className="hero-stage" aria-label={locale === 'zh' ? '游戏开发与 Bio AI 两条业务线' : 'Game development and Bio AI'}>
-          <Link className="field-card field-game" href="/games">
-            <div className="field-visual"><Image src="/abby-title.png" alt={locale === 'zh' ? '像素动作游戏《艾比之星》画面' : 'Pixel action game Abby Star'} fill sizes="(max-width: 900px) 80vw, 38vw" className="game-image" priority /></div>
-            <div className="field-meta"><span>01 / GAME STUDIO</span><strong>{t.fields[0]}</strong><i>↗</i></div>
-          </Link>
+          <a className="field-card field-game" href={remakeHref}>
+            <div className="field-visual"><Image src="/abbystar3d/home.webp" alt={locale === 'zh' ? '《艾比之星》3D 重制版中凤凰树下的新住宅' : 'A new home beneath the flame tree in the 3D remake of Abby Star'} fill sizes="(max-width: 900px) 80vw, 38vw" className="game-image" priority /></div>
+            <div className="field-meta"><span>01 / {locale === 'zh' ? '开发中' : 'IN DEVELOPMENT'}</span><strong>{t.fields[0]}</strong><i>↗</i></div>
+          </a>
           <Link className="field-card field-bio" href="/medicine-ai">
             <div className="bio-visual" aria-hidden="true"><span className="bio-core">AI</span><i className="bio-node node-a" /><i className="bio-node node-b" /><i className="bio-node node-c" /><i className="bio-node node-d" /></div>
             <div className="field-meta"><span>02 / MEDICINE AI</span><strong>{t.fields[1]}</strong><i>↗</i></div>
@@ -189,16 +190,17 @@ export default function HomeClient({
 
       <section className="game-section">
         <div className="game-art">
-          <Image src="/abby-gameplay.png" alt={locale === 'zh' ? '《艾比之星》游戏场景' : 'Abby Star gameplay scene'} fill sizes="(max-width: 900px) 100vw, 54vw" className="pixel-image" />
-          <div className="art-stamp"><span>ORIGINAL IP</span><strong>ABBY<br />STAR</strong></div>
+          <Image src="/abbystar3d/river.webp" alt={locale === 'zh' ? '《艾比之星》住宅沙盘里的临水弧形公路和通往屋后的桥' : 'A waterfront road curves toward a bridge behind the house in Abby Star'} fill sizes="(max-width: 980px) 100vw, 54vw" className="remake-image" />
+          <div className="art-stamp"><span>{locale === 'zh' ? '临水公路 · 开发中' : 'WATERFRONT ROAD'}</span><strong>ABBY<br />STAR 3D</strong></div>
         </div>
         <div className="game-content">
           <p className="section-label blue-label">{t.gameKicker}</p>
           <h2>{t.gameTitle}</h2>
           <p className="body-copy">{t.gameBody}</p>
+          <a className="section-direction-link" href={remakeHref}>{t.gameCta} <span>↗</span></a>
           <div className="product-card">
             <small>{t.gameProduct}</small>
-            <div className="product-title"><strong>{t.gameName}</strong><span>ABBY STAR</span></div>
+            <div className="product-title"><strong>{t.gameName}</strong><span>TapTap · 2026.12</span></div>
             <p>{t.gameDesc}</p>
             <div className="metrics">
               {t.gameMetrics.map(([value, label]) => <div key={label}><strong>{value}</strong><span>{label}</span></div>)}
